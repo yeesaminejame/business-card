@@ -1,0 +1,77 @@
+/* styles.css */
+
+body {
+    border: 5px solid #274472;
+    padding: 20px;
+    margin: 40px auto;
+    width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(39, 68, 114, 0.5);
+}
+
+.background {
+    background-image: url(background.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.business-card {
+    font-size: medium;
+    font-style: bold;
+    font-family:'Courier New', Courier, monospace
+}
+
+.business-card {
+    color: #274472;
+}
+
+.business-card {
+  display: flex;   
+  align-items: center;
+  justify-content: center;
+  gap: 10px;              
+}
+
+.business-card img {
+  width: 50px;            
+  height: auto;
+}
+
+.position {
+    font-size: smaller;
+    font-style: bold;
+    font-family:'Courier New', Courier, monospace
+}
+
+.position {
+    position: relative;
+    bottom: 30px;
+    color: #274472;
+}
+
+.position {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    font-size:x-small;
+    font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.card {
+    position: relative;
+    bottom: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #274472;
+}
+
+.logo {
+    width: 24px;
+    vertical-align: middle;
+    margin-left: 10px;
+}
